@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Print Fountain - custom printing, personalized gifts, photo printing, business cards, banners and more.">
+  <title>Print Fountain | Your Ideas, Our Printing!</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="announcement">✨ Make it personal. Make it memorable. Make it with Print Fountain!</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Print Fountain home">
+      <img class="brand-logo" src="assets/logo.png" alt="Print Fountain 3D globe logo">
+      <span class="brand-copy"><strong>PRINT FOUNTAIN</strong><small>Your Ideas, Our Printing!</small></span>
+    </a>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#products">Products <span class="nav-badge">SHOP</span></a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Get a Quote <span>↗</span></a>
+    </nav>
+    <div class="header-right">
+      <button class="cart-trigger" id="cartTrigger" aria-label="View Shopping Cart">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-text">Cart</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shapes shape-one"></div>
+      <div class="hero-shapes shape-two"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><i></i> YOUR LOCAL CREATIVE PRINTING PARTNER</span>
+        <h1>Ideas that deserve<br>to be <span>printed.</span></h1>
+        <p>From custom T-shirts and thoughtful gifts to business essentials and big, bold banners — bring your ideas to
+          life with Print Fountain.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#products">Shop Products <span>🛍️</span></a>
+          <a class="button button-light" href="#services">Explore Services <span>→</span></a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-icons"><b>✦</b><b>●</b><b>✿</b></div><span><strong>Creative ideas. Personal
+              touches.</strong><br>Made for your moments and your business.</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
+        <div class="hero-card card-main">
+          <div class="card-label">MADE JUST FOR YOU</div>
+          <div class="mock-products">
+            <div class="mock-shirt"><span>YOUR<br>DESIGN</span></div>
+            <div class="mock-mug"><span>☀</span></div>
+            <div class="mock-tote"><span>CREATE<br>MORE</span></div>
+          </div>
+          <div class="card-footer"><span>✨ CUSTOM PRINTS</span><span>✦ PERSONALIZED GIFTS</span></div>
+        </div>
+        <div class="floating-tag tag-top">🎨 Bring your idea</div>
+        <div class="floating-tag tag-bottom">🎁 Make it special</div>
+        <div class="hero-spark spark-one">✦</div>
+        <div class="hero-spark spark-two">✳</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>🎨</span><strong>Custom creations</strong></div>
+      <div><span>🖨️</span><strong>Print solutions</strong></div>
+      <div><span>🎁</span><strong>Personalized gifts</strong></div>
+      <div><span>💡</span><strong>Ideas made real</strong></div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="section-heading">
+        <span class="eyebrow">CUSTOM PRINT STORE</span>
+        <h2>Personalized Products. <span>Printed Just for You.</span></h2>
+        <p>Explore our bestseller custom merchandise, drinkware, corporate kits & everyday gifts. Customize with your
+          name, photo, or company logo with instant WhatsApp order.</p>
+      </div>
+
+      <!-- Store Controls -->
+      <div class="store-toolbar">
+        <div class="store-search-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="productSearch" placeholder="Search ID cards, photo prints, gifts, pens, files, mugs..."
+            aria-label="Search products">
+          <button id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search"
+            style="display:none;">✕</button>
+        </div>
+        <div class="store-sort-wrap">
+          <label for="productSort">Sort by:</label>
+          <select id="productSort" aria-label="Sort products">
+            <option value="featured">Featured Picks</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="category-filters" id="categoryFilters" role="tablist" aria-label="Filter products by category">
+        <button class="filter-btn active" data-category="all" role="tab" aria-selected="true">All Products <span
+            class="filter-count" id="allProductsCount">(20)</span></button>
+        <button class="filter-btn" data-category="id-cards" role="tab" aria-selected="false">🪪 ID Cards</button>
+        <button class="filter-btn" data-category="photo-printing" role="tab" aria-selected="false">🖼️ Photo Printing</button>
+        <button class="filter-btn" data-category="custom-gifts" role="tab" aria-selected="false">🎁 Customized Gifts</button>
+        <button class="filter-btn" data-category="pens-files" role="tab" aria-selected="false">📁 Custom Pens & Files</button>
+        <button class="filter-btn" data-category="apparel" role="tab" aria-selected="false">👕 T-Shirts & Caps</button>
+        <button class="filter-btn" data-category="drinkware" role="tab" aria-selected="false">☕ Mugs & Bottles</button>
+        <button class="filter-btn" data-category="corporate" role="tab" aria-selected="false">💼 Corporate Kits</button>
+      </div>
+
+      <!-- Trust Badges Bar -->
+      <div class="store-perks-bar">
+        <div class="store-perk"><span class="perk-icon">⚡</span>
+          <div><strong>Min Order: 1 Pc</strong><small>Single pieces welcome</small></div>
+        </div>
+        <div class="store-perk"><span class="perk-icon">🎨</span>
+          <div><strong>Free Mockup</strong><small>WhatsApp proof before print</small></div>
+        </div>
+        <div class="store-perk"><span class="perk-icon">🏷️</span>
+          <div><strong>Bulk Discounts</strong><small>Up to 40% off on bulk orders</small></div>
+        </div>
+        <div class="store-perk"><span class="perk-icon">✨</span>
+          <div><strong>HD Color Printing</strong><small>Vibrant, fade-resistant quality</small></div>
+        </div>
+      </div>
+
+      <!-- Product Grid Container (Populated dynamically via script.js) -->
+      <div class="product-grid" id="productGrid"></div>
+
+      <div class="product-empty-state" id="productEmptyState" style="display:none;">
+        <div class="empty-emoji">🔍</div>
+        <h3>No matching products found</h3>
+        <p>Try searching for "t-shirt", "mug", "bottle", "corporate", or reset filters.</p>
+        <button class="button button-primary reset-filter-btn" id="resetFiltersBtn">View All Products</button>
+      </div>
+
+      <!-- Bulk Customization Banner -->
+      <div class="bulk-order-banner">
+        <div class="bulk-content">
+          <span class="badge-pill">BULK & CORPORATE ENQUIRY</span>
+          <h3>Need 50+ pieces for your office, team, or college fest?</h3>
+          <p>Get exclusive tier pricing, free physical sample approval, custom branded packaging, and dedicated support.
+          </p>
+        </div>
+        <a class="button button-primary bulk-cta" href="#contact">Get Bulk Quote <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="section-heading">
+        <span class="eyebrow">WHAT WE CAN CREATE</span>
+        <h2>One place. <span>So many possibilities.</span></h2>
+        <p>Find the right print or personalized product for your event, your brand, or someone special.</p>
+      </div>
+      <div class="service-grid" id="serviceGrid">
+        <article class="service-card">
+          <div class="service-icon pink">👕</div>
+          <h3>T-Shirt Printing</h3>
+          <p>Wear your idea with custom designs for teams, events and everyday style.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon yellow">🎁</div>
+          <h3>Customized Gifts</h3>
+          <p>Personalized surprises that make birthdays, celebrations and moments special.</p><a href="#contact">Enquire
+            now <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon blue">🖨️</div>
+          <h3>Digital Printing</h3>
+          <p>Useful print solutions for personal, educational and business needs.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon lavender">🖼️</div>
+          <h3>Photo Printing</h3>
+          <p>Turn favourite memories into prints you can keep, share and display.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <!-- <article class="service-card"><div class="service-icon green">💳</div><h3>Visiting Cards</h3><p>Make a memorable first impression with professional business cards.</p><a href="#contact">Enquire now <b>↗</b></a></article> -->
+        <!-- <article class="service-card"><div class="service-icon orange">🪧</div><h3>Flex & Banner Printing</h3><p>Get noticed with banners and large-format prints for your promotions.</p><a href="#contact">Enquire now <b>↗</b></a></article> -->
+        <article class="service-card">
+          <div class="service-icon aqua">🪪</div>
+          <h3>ID Cards</h3>
+          <p>Personal and organizational ID card printing for your requirements.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon pink">👜</div>
+          <h3>Bags Printing</h3>
+          <p>Make bags your own with custom artwork, names or brand designs.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon yellow">🌼</div>
+          <h3>Printed Flower Pots</h3>
+          <p>Colourful customized pots to brighten up gifts, desks and spaces.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon blue">🖊️</div>
+          <h3>Custom Pens & Files</h3>
+          <p>Personalized stationery for offices, schools, events and promotions.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon lavender">☕</div>
+          <h3>Cups & Mugs</h3>
+          <p>Custom printed cups and mugs for gifting or everyday use.</p><a href="#contact">Enquire now <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon green">🏆</div>
+          <h3>Sports Cups & Trophies</h3>
+          <p>Celebrate achievements with customized sports cups and awards.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon orange">🧢</div>
+          <h3>Customized Caps</h3>
+          <p>Add a name, logo or design to caps for teams and promotions.</p><a href="#contact">Enquire now <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon aqua">📦</div>
+          <h3>Gift Boxes</h3>
+          <p>Personalized gift packaging for thoughtful and memorable presents.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+        <article class="service-card">
+          <div class="service-icon pink">✨</div>
+          <h3>Other Custom Services</h3>
+          <p>Have a different idea? Tell us what you need and let's explore it.</p><a href="#contact">Enquire now
+            <b>↗</b></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-band" id="about">
+      <div class="feature-image">
+        <img src="assets/print-fountain-storefront.png" alt="Print Fountain shop front">
+        <span class="image-sticker">LOCAL<br>PRINT<br>PARTNER ✦</span>
+      </div>
+      <div class="feature-copy">
+        <span class="eyebrow">A LITTLE ABOUT US</span>
+        <h2>Your idea is the<br><span>starting point.</span></h2>
+        <p>At Print Fountain, we help turn everyday ideas into printed products and personalized creations. Whether you
+          need something for your business, an event, a team or a gift, let's make it yours.</p>
+        <ul>
+          <li>✓ A variety of printing and customization options</li>
+          <li>✓ Solutions for personal and business needs</li>
+          <li>✓ Friendly help with your requirements</li>
+        </ul>
+        <a class="button button-primary" href="#contact">Let's create together <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading">
+        <span class="eyebrow">A FEW IDEAS TO INSPIRE YOU</span>
+        <h2>Made to be <span>noticed.</span></h2>
+        <p>Here are examples of the kinds of products you can showcase. Replace these sample visuals with the shop's
+          actual work.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-tile tile-shirt">
+          <div class="gallery-emoji">👕</div>
+          <div><small>PERSONAL STYLE</small>
+            <h3>Custom T-shirts</h3>
+          </div>
+        </div>
+        <div class="gallery-tile tile-gift">
+          <div class="gallery-emoji">🎁</div>
+          <div><small>THOUGHTFUL MOMENTS</small>
+            <h3>Personalized gifts</h3>
+          </div>
+        </div>
+        <div class="gallery-tile tile-brand">
+          <div class="gallery-emoji">💼</div>
+          <div><small>BUSINESS ESSENTIALS</small>
+            <h3>Cards & stationery</h3>
+          </div>
+        </div>
+        <div class="gallery-tile tile-event">
+          <div class="gallery-emoji">🏆</div>
+          <div><small>CELEBRATE BIG</small>
+            <h3>Event prints & awards</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div><span class="eyebrow">HAVE SOMETHING IN MIND?</span>
+        <h2>Let's make something<br><span>worth keeping.</span></h2>
+        <p>Tell us what you'd like to print or personalize. We'll be happy to hear your idea.</p>
+      </div>
+      <a class="button button-dark" href="#contact">Start an Enquiry <span>↗</span></a>
+      <div class="cta-decoration">✳</div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-info">
+        <span class="eyebrow">LET'S TALK PRINT</span>
+        <h2>Have a project?<br><span>Talk to us.</span></h2>
+        <p>Share your requirements and we'll help you take the next step.</p>
+        <div class="contact-detail"><span>📍</span>
+          <div><small>VISIT OUR SHOP</small><strong>Print Fountain</strong>
+            <p>Please add the shop's full address here.</p>
+          </div>
+        </div>
+        <div class="contact-detail"><span>📞</span>
+          <div><small>CALL US</small><strong>Add shop phone number</strong>
+            <p>Replace with the confirmed business number.</p>
+          </div>
+        </div>
+        <div class="contact-detail"><span>🕒</span>
+          <div><small>SHOP HOURS</small><strong>Contact us for timings</strong>
+            <p>Add the correct opening and closing hours.</p>
+          </div>
+        </div>
+      </div>
+      <form class="enquiry-form" id="enquiryForm">
+        <h3>Send an enquiry</h3>
+        <p>Fill in your details and your message will open in WhatsApp.</p>
+        <label for="customerName">Your name</label><input id="customerName" name="name" placeholder="Enter your name"
+          required>
+        <label for="customerPhone">Phone number</label><input id="customerPhone" name="phone" type="tel"
+          placeholder="Enter your phone number" required>
+        <label for="serviceSelect">What are you looking for?</label>
+        <select id="serviceSelect" name="service" required>
+          <option value="">Choose a product or service</option>
+          <option>Custom T-Shirts & Apparel</option>
+          <option>Magic Mugs & Drinkware</option>
+          <option>Smart LED Temperature Bottles</option>
+          <option>Executive Corporate Welcome Kits</option>
+          <option>Smart NFC & PVC ID Cards + Lanyards</option>
+          <option>Custom Engraved Pens & Diaries</option>
+          <option>Personalized Gifts & Photo Acrylics</option>
+          <option>Digital, Flex & Banner Printing</option>
+          <option>Bulk Order (50+ pieces)</option>
+          <option>Other Custom Printing</option>
+        </select>
+        <label for="customerMessage">Tell us a little more</label><textarea id="customerMessage" name="message" rows="4"
+          placeholder="Quantity, design idea, date needed..."></textarea>
+        <button class="button button-primary form-submit" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
+        <small class="form-note">Demo form: add the shop's WhatsApp number in script.js before sharing.</small>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/logo.png"
+        alt="Print Fountain 3D globe logo"><span class="brand-copy"><strong>PRINT FOUNTAIN</strong><small>Your Ideas,
+          Our Printing!</small></span></a>
+    <p>Creative prints. Personal touches. Made with care.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> Print Fountain. Sample website concept.</span><a
+        href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <!-- Floating Cart Button -->
+  <button class="floating-cart-btn" id="floatingCartBtn" aria-label="Open Shopping Cart">
+    <span class="floating-cart-icon">🛒</span>
+    <span class="floating-cart-count" id="floatingCartCount">0</span>
+  </button>
+
+  <!-- Shopping Cart Slide-over Drawer -->
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <div class="cart-title-box">
+        <h3>Shopping Cart</h3>
+        <span class="cart-badge-total" id="cartItemsBadge">0 items</span>
+      </div>
+      <button class="cart-close-btn" id="closeCartBtn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-body" id="cartBody">
+      <!-- Items dynamically inserted here -->
+    </div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-line">
+        <span>Subtotal</span>
+        <strong id="cartSubtotalText">₹0</strong>
+      </div>
+      <div class="cart-summary-line highlight-line">
+        <span>Design Proof</span>
+        <span class="free-tag">100% FREE</span>
+      </div>
+      <div class="cart-summary-line total-line">
+        <span>Total Amount</span>
+        <strong id="cartTotalText">₹0</strong>
+      </div>
+      <button class="button button-primary checkout-btn" id="checkoutBtn">
+        Proceed to WhatsApp Order <span>💬</span>
+      </button>
+      <p class="checkout-hint">🔒 No advance online payment needed. Share logo/photo on WhatsApp & approve proof before
+        printing!</p>
+    </div>
+  </aside>
+
+  <!-- Product Customizer / Quick View Modal -->
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="product-modal" id="productModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="modal-close-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+    <div class="modal-content" id="modalContent">
+      <!-- Populated dynamically -->
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="cart-toast" id="cartToast" role="alert" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
